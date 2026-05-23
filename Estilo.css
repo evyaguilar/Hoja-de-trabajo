@@ -1,0 +1,23 @@
+body{
+    background-color: lightslategrey;
+}
+button{
+    background-color: cornflowerblue;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+}
+h1{
+color: blue;
+font-family: 'Times New Roman', Times, serif;
+font-size: 30px;
+}
+input{
+    background-color: lightskyblue;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+}
